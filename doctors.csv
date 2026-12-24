@@ -1,0 +1,65 @@
+doctor_id,department,clinic,experience_years
+501,General Medicine,Kesar Bagh,20
+502,Paediatrics,Lakeside,17
+503,Dermatology,Ring Road East,8
+504,Orthopaedics,Station Road,23
+505,Gynaecology,Mill Area,6
+506,ENT,Canal Colony,5
+507,Ophthalmology,Kesar Bagh,22
+508,Cardiology,Lakeside,23
+509,General Medicine,Ring Road East,22
+510,Paediatrics,Station Road,4
+511,Dermatology,Mill Area,22
+512,Orthopaedics,Canal Colony,13
+513,Gynaecology,Kesar Bagh,19
+514,ENT,Lakeside,18
+515,Ophthalmology,Ring Road East,17
+516,Cardiology,Station Road,20
+517,ENT,Mill Area,13
+518,Dermatology,Canal Colony,5
+519,General Medicine,Kesar Bagh,12
+520,Cardiology,Lakeside,9
+521,Ophthalmology,Ring Road East,15
+522,Dermatology,Station Road,21
+523,ENT,Mill Area,13
+524,Paediatrics,Canal Colony,27
+525,General Medicine,Kesar Bagh,3
+526,ENT,Lakeside,24
+527,Dermatology,Ring Road East,26
+528,Dermatology,Station Road,6
+529,Cardiology,Mill Area,11
+530,Cardiology,Canal Colony,3
+531,Dermatology,Kesar Bagh,4
+532,General Medicine,Lakeside,3
+533,Paediatrics,Ring Road East,15
+534,General Medicine,Station Road,3
+535,Paediatrics,Mill Area,7
+536,Dermatology,Canal Colony,15
+537,General Medicine,Kesar Bagh,22
+538,General Medicine,Lakeside,24
+539,Ophthalmology,Ring Road East,16
+540,General Medicine,Station Road,10
+541,Dermatology,Mill Area,22
+542,Orthopaedics,Canal Colony,7
+543,Orthopaedics,Kesar Bagh,11
+544,Ophthalmology,Lakeside,5
+545,Dermatology,Ring Road East,4
+546,Paediatrics,Station Road,5
+547,Ophthalmology,Mill Area,24
+548,Orthopaedics,Canal Colony,21
+549,General Medicine,Kesar Bagh,25
+550,General Medicine,Lakeside,18
+551,Paediatrics,Ring Road East,5
+552,Orthopaedics,Station Road,26
+553,General Medicine,Mill Area,14
+554,Dermatology,Canal Colony,16
+555,General Medicine,Kesar Bagh,21
+556,Gynaecology,Lakeside,21
+557,General Medicine,Ring Road East,23
+558,Paediatrics,Station Road,26
+559,Cardiology,Mill Area,17
+560,Orthopaedics,Canal Colony,12
+561,Dermatology,Kesar Bagh,25
+562,ENT,Lakeside,11
+563,Paediatrics,Ring Road East,24
+564,Dermatology,Station Road,24
